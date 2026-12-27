@@ -1,0 +1,245 @@
+{
+  "nama_model": "Random Forest (Tuning)",
+  "metrik_terbaik": {
+    "Accuracy": 0.8489,
+    "Precision": 0.6731,
+    "Recall": 0.7654,
+    "F1-score": 0.7163
+  },
+  "fitur_numerik": [
+    "indeks_pembangunan_kota",
+    "lama_pengalaman_thn",
+    "jeda_pindah_kerja_thn",
+    "jam_pelatihan",
+    "jumlah_modul_selesai",
+    "skor_kepuasan_kerja",
+    "persentase_kenaikan_gaji",
+    "estimasi_gaji_bulanan_juta"
+  ],
+  "fitur_kategorikal": [
+    "jenis_kelamin",
+    "pengalaman_relevan",
+    "status_kuliah",
+    "pendidikan",
+    "jurusan",
+    "ukuran_perusahaan",
+    "tipe_perusahaan",
+    "akses_lamaran_linkedin",
+    "sertifikasi_it"
+  ],
+  "semua_fitur": [
+    "indeks_pembangunan_kota",
+    "jenis_kelamin",
+    "pengalaman_relevan",
+    "status_kuliah",
+    "pendidikan",
+    "jurusan",
+    "lama_pengalaman_thn",
+    "ukuran_perusahaan",
+    "tipe_perusahaan",
+    "jeda_pindah_kerja_thn",
+    "jam_pelatihan",
+    "jumlah_modul_selesai",
+    "skor_kepuasan_kerja",
+    "persentase_kenaikan_gaji",
+    "akses_lamaran_linkedin",
+    "estimasi_gaji_bulanan_juta",
+    "sertifikasi_it"
+  ],
+  "opsi_kategori": {
+    "jenis_kelamin": [
+      "lainnya",
+      "laki-laki",
+      "perempuan"
+    ],
+    "pengalaman_relevan": [
+      "ada",
+      "tidak ada"
+    ],
+    "status_kuliah": [
+      "kuliah paruh waktu",
+      "kuliah penuh waktu",
+      "tidak kuliah"
+    ],
+    "pendidikan": [
+      "s1",
+      "s2",
+      "s3",
+      "sd",
+      "sma"
+    ],
+    "jurusan": [
+      "bisnis",
+      "humaniora",
+      "lainnya",
+      "seni",
+      "stem",
+      "tanpa jurusan"
+    ],
+    "ukuran_perusahaan": [
+      "10-49",
+      "100-500",
+      "1000-4999",
+      "10000+",
+      "50-99",
+      "500-999",
+      "5000-9999",
+      "<10"
+    ],
+    "tipe_perusahaan": [
+      "lainnya",
+      "lsm",
+      "sektor publik",
+      "startup berpendanaan",
+      "startup tahap awal",
+      "swasta (pt)"
+    ],
+    "akses_lamaran_linkedin": [
+      "kadang",
+      "sering",
+      "tidak pernah"
+    ],
+    "sertifikasi_it": [
+      "data science bootcamp",
+      "sertifikasi lainnya",
+      "tidak ada"
+    ]
+  },
+  "statistik_numerik": {
+    "indeks_pembangunan_kota": {
+      "min": 0.448,
+      "median": 0.903,
+      "max": 0.949
+    },
+    "lama_pengalaman_thn": {
+      "min": 0.0,
+      "median": 9.0,
+      "max": 21.0
+    },
+    "jeda_pindah_kerja_thn": {
+      "min": 0.0,
+      "median": 1.0,
+      "max": 5.0
+    },
+    "jam_pelatihan": {
+      "min": 1.0,
+      "median": 47.0,
+      "max": 940.0
+    },
+    "jumlah_modul_selesai": {
+      "min": 0.0,
+      "median": 6.0,
+      "max": 44.0
+    },
+    "skor_kepuasan_kerja": {
+      "min": 30.0,
+      "median": 69.3,
+      "max": 90.0
+    },
+    "persentase_kenaikan_gaji": {
+      "min": 0.0,
+      "median": 11.38,
+      "max": 20.0
+    },
+    "estimasi_gaji_bulanan_juta": {
+      "min": 0.22,
+      "median": 17.91,
+      "max": 43.85
+    }
+  },
+  "feature_importance": {
+    "akses_lamaran_linkedin": 0.2561,
+    "skor_kepuasan_kerja": 0.1428,
+    "indeks_pembangunan_kota": 0.1424,
+    "persentase_kenaikan_gaji": 0.0807,
+    "ukuran_perusahaan": 0.0658,
+    "tipe_perusahaan": 0.0587,
+    "estimasi_gaji_bulanan_juta": 0.0478,
+    "lama_pengalaman_thn": 0.0322,
+    "jam_pelatihan": 0.028,
+    "pendidikan": 0.0246,
+    "status_kuliah": 0.0234,
+    "jurusan": 0.0226,
+    "jumlah_modul_selesai": 0.0218,
+    "pengalaman_relevan": 0.0151,
+    "jeda_pindah_kerja_thn": 0.0138,
+    "jenis_kelamin": 0.0138,
+    "sertifikasi_it": 0.0104
+  },
+  "perbandingan_9_model": [
+    {
+      "Skenario": "Direct",
+      "Model": "Logistic Regression",
+      "Accuracy": 0.7592,
+      "Precision": 0.5538,
+      "Recall": 0.2011,
+      "F1-score": 0.2951
+    },
+    {
+      "Skenario": "Preprocessing",
+      "Model": "Logistic Regression",
+      "Accuracy": 0.8103,
+      "Precision": 0.5878,
+      "Recall": 0.799,
+      "F1-score": 0.6773
+    },
+    {
+      "Skenario": "Tuning",
+      "Model": "Logistic Regression",
+      "Accuracy": 0.8361,
+      "Precision": 0.651,
+      "Recall": 0.7382,
+      "F1-score": 0.6919
+    },
+    {
+      "Skenario": "Direct",
+      "Model": "Random Forest",
+      "Accuracy": 0.9452,
+      "Precision": 0.9117,
+      "Recall": 0.8651,
+      "F1-score": 0.8878
+    },
+    {
+      "Skenario": "Preprocessing",
+      "Model": "Random Forest",
+      "Accuracy": 0.8601,
+      "Precision": 0.7782,
+      "Recall": 0.6136,
+      "F1-score": 0.6862
+    },
+    {
+      "Skenario": "Tuning",
+      "Model": "Random Forest",
+      "Accuracy": 0.8489,
+      "Precision": 0.6731,
+      "Recall": 0.7654,
+      "F1-score": 0.7163
+    },
+    {
+      "Skenario": "Direct",
+      "Model": "Voting (LR + KNN + DT)",
+      "Accuracy": 0.7796,
+      "Precision": 0.7188,
+      "Recall": 0.1979,
+      "F1-score": 0.3104
+    },
+    {
+      "Skenario": "Preprocessing",
+      "Model": "Voting (LR + KNN + DT)",
+      "Accuracy": 0.84,
+      "Precision": 0.6703,
+      "Recall": 0.7047,
+      "F1-score": 0.6871
+    },
+    {
+      "Skenario": "Tuning",
+      "Model": "Voting (LR + KNN + DT)",
+      "Accuracy": 0.8473,
+      "Precision": 0.6807,
+      "Recall": 0.7298,
+      "F1-score": 0.7044
+    }
+  ],
+  "jumlah_data_bersih": 19158,
+  "proporsi_kelas_1": 0.2493
+}
